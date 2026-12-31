@@ -1,27 +1,29 @@
 ## Hi, I'm Axat 👋
 
-Engineering @ [defi.com](https://defi.com). I own the **wallet core and web3 stack**, and I build the **AI engineering infrastructure** we ship with.
+**Engineering Lead @ [defi.com](https://defi.com)**\
+Blockchain, cryptography and too many AI agents.
 
-5+ years in web3 · 2+ years building AI agents · Delhi, India
+5+ years building web3 products and backend systems · 2+ years building AI agents · Delhi, India
 
 ### What I work on
 
-- **Wallet core (defi.com):** passkey-based multichain smart accounts on Ethereum, Base and Tempo. Covers deployment, transaction execution and account recovery, across the frontend, shared SDKs and Rust services.
-- **Rust backend + infra:** ported the passkey and fiat servers from TypeScript to Rust/Axum, with a TS↔Rust parity test harness. Provisioned Azure staging (114 resources) with OpenTofu.
-- **AI engineering infra:** AI code review with isolated execution, read-only model credentials, and review/merge permissions enforced at the gateway.
-- **Before:** agent frameworks and subgraphs on 8+ networks at [Valory](https://valory.xyz) (Olas, agents.fun). Earlier: blockchain infra and smart contracts at Infrablok and SoluLab.
+- **Engineering Lead · Founding Team ([defi.com](https://defi.com)):** leading engineering direction, technical planning, and delivery priorities with product and design.
+- **Multichain wallet core:** passkey-based smart accounts across Ethereum, Base, and Tempo — covering deployment, transaction execution, and account recovery across frontend, shared SDKs, and Rust services.
+- **Stealth payments on Base:** ERC-5564 stealth payments with ERC-7579 modules on Base mainnet.
+- **Rust backend, indexing & infra:** ported passkey and fiat services from TypeScript to Rust/Axum with a TS↔Rust parity test harness, built on-chain indexing with Ponder, and provisioned Azure infrastructure via OpenTofu.
+- **AI engineering systems:** isolated AI code-review infrastructure with read-only model credentials and gateway-enforced review and merge permissions.
+- **Before:** core contributor to the `meme-ooorr` agent framework and maintainer of subgraphs across 8+ networks at [Valory](https://www.valory.xyz/) (Olas, agents.fun). Earlier: blockchain infrastructure and smart contracts at [Infrablok](https://infrablok.com/) and [SoluLab](https://www.solulab.com/).
 
-### Open source
+### Selected projects
 
-- [**axstack**](https://github.com/axatbhardwaj/axstack): engineering workflows for AI agents, from scoping through a reviewed PR. Strict TDD, cross-model review, T3 Code orchestration.
-- [**evm-risk-sim**](https://github.com/axatbhardwaj/evm-risk-sim): block-pinned EVM transaction simulation and wallet-risk evaluation (EOA + ERC-4337).
-- [**erc-4337**](https://github.com/axatbhardwaj/erc-4337): a minimal ERC-4337 smart account built from scratch ([write-up](https://axatbhardwaj.xyz/blog/)).
-- [**Haoshoku**](https://github.com/axatbhardwaj/Haoshoku): modular Linux setup toolkit for Arch and Debian.
+- [**axstack**](https://github.com/axatbhardwaj/axstack): six Markdown skills for T3 Code (Observe, Orient, Decide, Act, Explain, Publish).
+- [**erc-4337**](https://github.com/axatbhardwaj/erc-4337): a minimal ERC-4337 smart account built from scratch ([write-up](https://axatbhardwaj.xyz/blog/erc-4337-account-abstraction/)).
+- [**Haoshoku**](https://github.com/axatbhardwaj/Haoshoku): modular Linux setup toolkit for Arch-family desktops and Debian servers.
 
 ### Stack
 
-**Rust** · **TypeScript** · **Python** · **Solidity** · account abstraction · passkeys/WebAuthn · The Graph / Ponder · PostgreSQL · Redis · Azure · Docker · OpenTofu · LLM agents, evals, automated review
+**Rust** · **TypeScript** · **Python** · **Solidity** · ERC-4337 / ERC-7579 · passkeys/WebAuthn · The Graph / Ponder · PostgreSQL · Redis · Azure · Docker · OpenTofu · AI agents & automated review
 
 ### Elsewhere
 
-[Website](https://axatbhardwaj.xyz) · [Blog](https://axatbhardwaj.xyz/blog/) · [LinkedIn](https://linkedin.com/in/axatbhardwaj) · [X](https://x.com/axatbhardwaj) · [Book a call](https://cal.com/axatbhardwaj)
+[Website](https://axatbhardwaj.xyz) · [Blog](https://axatbhardwaj.xyz/blog/) · [LinkedIn](https://www.linkedin.com/in/axatbhardwaj) · [X](https://x.com/axatbhardwaj)
