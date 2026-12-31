@@ -26,4 +26,4 @@ Blockchain, cryptography and too many AI agents.
 
 ### Elsewhere
 
-[Website](https://axatbhardwaj.xyz) · [Blog](https://axatbhardwaj.xyz/blog/) · [LinkedIn](https://www.linkedin.com/in/axatbhardwaj) · [X](https://x.com/axatbhardwaj)
+[Website](https://axatbhardwaj.xyz) · [Blog](https://axatbhardwaj.xyz/blog/) · [LinkedIn](https://www.linkedin.com/in/axatbhardwaj) · [X](https://x.com/axatbhardwaj) · [Book a 30-minute call on X (sign-in required)](https://call.x.com/book/pq4txq-P64wgrOQ0b1N)
